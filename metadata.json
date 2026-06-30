@@ -1,0 +1,6 @@
+{
+  "name": "Student Task Management System",
+  "description": "A comprehensive MERN-based Task Management System for students and administrators, featuring authentications, rich task dashboards, calendars, custom profile edits, and automated notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
